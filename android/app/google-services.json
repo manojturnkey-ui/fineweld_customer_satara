@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "464748064826",
+    "project_id": "fineweld-engineer-542bf",
+    "storage_bucket": "fineweld-engineer-542bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:464748064826:android:9b00d9872b1c8f444fc503",
+        "android_client_info": {
+          "package_name": "com.fineweld.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuYw6C1mCmHbOWfo7xLPq0VBdKtmoWldk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:464748064826:android:d7686517b68d90ba4fc503",
+        "android_client_info": {
+          "package_name": "com.fineweld.engineer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuYw6C1mCmHbOWfo7xLPq0VBdKtmoWldk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
